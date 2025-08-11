@@ -1,0 +1,4 @@
+oj:
+  username: "your_user_name"
+  password: "your_password_with_md5"
+  excel-path: "standings.xlsx" 
